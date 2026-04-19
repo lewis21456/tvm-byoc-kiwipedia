@@ -1,0 +1,15 @@
+# build
+tvm/build/
+*.o
+*.so
+
+# python
+__pycache__/
+*.pyc
+
+# audio / output
+*.wav
+*.log
+
+# OS
+.DS_Store
